@@ -1,0 +1,117 @@
+{
+  "tech_stack": [
+    "TypeScript",
+    "Next.js 15",
+    "React 19",
+    "Tailwind CSS",
+    "PostgreSQL",
+    "Express.js",
+    "Drizzle ORM",
+    "ChromaDB",
+    "LangChain",
+    "Google Generative AI"
+  ],
+  "features": [
+    {
+      "name": "Chat Interface",
+      "description": "AI-powered conversational interface for querying groundwater data with streaming responses",
+      "files": [
+        "frontend/app/chat/page.tsx",
+        "frontend/components/ChatComposer.tsx",
+        "frontend/components/MessageList.tsx",
+        "frontend/app/chat/ChatHeader.tsx",
+        "frontend/app/chat/WelcomeView.tsx",
+        "frontend/app/chat/ScrollToBottom.tsx"
+      ]
+    },
+    {
+      "name": "Map Visualization",
+      "description": "Interactive map showing India with groundwater data visualization and location search",
+      "files": [
+        "frontend/app/chat/MapWrapper.tsx",
+        "frontend/app/chat/IndiaMap.tsx",
+        "frontend/app/chat/MapContext.tsx"
+      ]
+    },
+    {
+      "name": "Data Visualization",
+      "description": "Charts and graphs for displaying groundwater data including bar charts, line charts, pie charts, and stats",
+      "files": [
+        "frontend/components/VisualizationRenderer.tsx",
+        "frontend/components/ChartRenderer.tsx",
+        "frontend/components/charts/BarChartComponent.tsx",
+        "frontend/components/charts/LineChartComponent.tsx",
+        "frontend/components/charts/PieChartComponent.tsx",
+        "frontend/components/charts/StatsChart.tsx",
+        "frontend/components/charts/ViewChartsTitle.tsx"
+      ]
+    },
+    {
+      "name": "PDF Export",
+      "description": "Export chat conversations and visualizations to PDF format",
+      "files": [
+        "frontend/components/ExportContainer.tsx",
+        "frontend/lib/pdfExport.ts"
+      ]
+    },
+    {
+      "name": "Internationalization",
+      "description": "Multi-language support using lingo.dev for i18n",
+      "files": [
+        "frontend/components/LanguageSelector.tsx",
+        "frontend/lib/locales.ts",
+        "frontend/app/lingo/dictionary.js",
+        "frontend/app/lingo/meta.json"
+      ]
+    },
+    {
+      "name": "Landing Page",
+      "description": "Marketing landing page with hero section, features, stats, and interactive demo",
+      "files": [
+        "frontend/app/page.tsx",
+        "frontend/components/landing/Hero.tsx",
+        "frontend/components/landing/Navigation.tsx",
+        "frontend/components/landing/Features.tsx",
+        "frontend/components/landing/Stats.tsx",
+        "frontend/components/landing/TechStack.tsx",
+        "frontend/components/landing/DataSources.tsx",
+        "frontend/components/landing/UseCases.tsx",
+        "frontend/components/landing/Footer.tsx",
+        "frontend/components/InteractiveDemoSection.tsx"
+      ]
+    },
+    {
+      "name": "Data Tables",
+      "description": "Table components for displaying structured groundwater data",
+      "files": [
+        "frontend/components/DataTable.tsx",
+        "frontend/components/DataAccordion.tsx",
+        "frontend/components/ui/table.tsx"
+      ]
+    },
+    {
+      "name": "Markdown Rendering",
+      "description": "Render markdown content in chat messages with syntax highlighting",
+      "files": [
+        "frontend/components/MarkdownRenderer.tsx"
+      ]
+    },
+    {
+      "name": "UI Utilities",
+      "description": "Utility functions and UI components including chart and table components",
+      "files": [
+        "frontend/lib/utils.ts",
+        "frontend/components/ui/chart.tsx",
+        "frontend/components/icons.tsx"
+      ]
+    },
+    {
+      "name": "Theme Provider",
+      "description": "Theme management with dark mode support using next-themes and HeroUI",
+      "files": [
+        "frontend/app/provider.tsx",
+        "frontend/app/layout.tsx"
+      ]
+    }
+  ]
+}
