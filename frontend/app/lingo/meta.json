@@ -1,0 +1,1617 @@
+{
+  "version": 0.1,
+  "files": {
+    "../components/ChatComposer.tsx": {
+      "scopes": {
+        "5/declaration/body/3/argument/1/openingElement/13/value/expression/1/expression/alternate": {
+          "type": "element",
+          "hash": "76a8497d7b546628b03bb81d5c1ce995",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Send"
+        },
+        "5/declaration/body/3/argument/1/openingElement/13/value/expression/1/expression/consequent": {
+          "type": "element",
+          "hash": "4c4b4d44708ba05fe8726cbc80122228",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Stop"
+        },
+        "5/declaration/body/3/argument/3": {
+          "type": "element",
+          "hash": "29b70428ec1d7c2372de0ce563a1e944",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Press Enter to send, Shift+Enter for new line"
+        }
+      }
+    },
+    "../components/DataAccordion.tsx": {
+      "scopes": {
+        "2/declaration/body/0/argument/1/1/1/expression/right/3/1": {
+          "type": "element",
+          "hash": "bb4269bc7726f6388b852ea0427a7874",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "💡 What this shows:"
+        },
+        "3/declaration/body/0/argument/1/1/1/expression/right/3/1": {
+          "type": "element",
+          "hash": "bb4269bc7726f6388b852ea0427a7874",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "💡 What this shows:"
+        }
+      }
+    },
+    "../components/InteractiveDemoSection.tsx": {
+      "scopes": {
+        "5/0/init/0/1/value": {
+          "type": "element",
+          "hash": "465fc7cb188d409cf893b4eb9daeb4ab",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "What is the groundwater status in Gujarat?"
+        },
+        "5/0/init/0/2/value": {
+          "type": "element",
+          "hash": "86ffe11944a07ade1dabb0f3a73a8dd4",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Based on the 2022-2023 assessment, Gujarat has a diverse groundwater profile with varying extraction levels across its 248 assessment blocks."
+        },
+        "5/0/init/0/3/value/0/1/value": {
+          "type": "element",
+          "hash": "d529e7e064389467ec8cdffee9539ba4",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Gujarat Groundwater Summary"
+        },
+        "5/0/init/0/3/value/1/2/value": {
+          "type": "element",
+          "hash": "7e123f0b012e9ecd4e531f3bcda5cb65",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Category Distribution in Gujarat"
+        },
+        "5/0/init/0/3/value/1/3/value": {
+          "type": "element",
+          "hash": "d7c7b385e9cedfd354fd75f12b810e78",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Breakdown of groundwater assessment categories"
+        },
+        "5/0/init/0/3/value/1/4/value/0/0/value": {
+          "type": "element",
+          "hash": "ada93874590744d555618373a66367a8",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "safe"
+        },
+        "5/0/init/0/3/value/1/4/value/1/0/value": {
+          "type": "element",
+          "hash": "9240b1c663cac819cd3b78f8bfa14706",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "semi_critical"
+        },
+        "5/0/init/0/3/value/1/4/value/2/0/value": {
+          "type": "element",
+          "hash": "295d76ac17ed6de62223cef546362827",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "critical"
+        },
+        "5/0/init/0/3/value/1/4/value/3/0/value": {
+          "type": "element",
+          "hash": "c9463885e69357b4c9d7c2088d1c0346",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "over_exploited"
+        },
+        "5/0/init/1/1/value": {
+          "type": "element",
+          "hash": "31807a8cec960133611a05860ae95701",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Compare Punjab vs Haryana"
+        },
+        "5/0/init/1/2/value": {
+          "type": "element",
+          "hash": "60a456103ddbb1109495ba99e0569e05",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Punjab and Haryana show contrasting groundwater extraction patterns. Punjab has higher over-exploitation rates, while Haryana maintains better balance."
+        },
+        "5/0/init/1/3/value/0/2/value": {
+          "type": "element",
+          "hash": "71d0221568ea239bc02e759f05caa450",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "State Comparison: Punjab vs Haryana"
+        },
+        "5/0/init/1/3/value/0/3/value": {
+          "type": "element",
+          "hash": "f2f54c63b62009a96e4f0b67a1bf990c",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Total extraction and recharge comparison"
+        },
+        "5/0/init/1/3/value/0/4/value/0/0/value": {
+          "type": "element",
+          "hash": "02e5161f15bdf3caa41fcb9899a68df2",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Punjab"
+        },
+        "5/0/init/1/3/value/0/4/value/1/0/value": {
+          "type": "element",
+          "hash": "c1f45223ba9b0962dddebcda04ac2652",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Haryana"
+        },
+        "5/0/init/2/1/value": {
+          "type": "element",
+          "hash": "2bb4f1bbb9be56d0802b7a7996e86c31",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "List Critical blocks in Rajasthan"
+        },
+        "5/0/init/2/2/value": {
+          "type": "element",
+          "hash": "4cc2922ddd43eb57160a728c80a4a2d5",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Rajasthan has several blocks classified as Critical based on the latest assessment. Here's the category distribution:"
+        },
+        "5/0/init/2/3/value/0/2/value": {
+          "type": "element",
+          "hash": "3cde1f64ef2db3b11993f8bf8e43beac",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Rajasthan Block Categories"
+        },
+        "5/0/init/2/3/value/0/3/value": {
+          "type": "element",
+          "hash": "682609f3d16f1dec3f363fd6513a53a3",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Distribution across assessment categories"
+        },
+        "5/0/init/2/3/value/0/4/value/0/0/value": {
+          "type": "element",
+          "hash": "ada93874590744d555618373a66367a8",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "safe"
+        },
+        "5/0/init/2/3/value/0/4/value/1/0/value": {
+          "type": "element",
+          "hash": "9240b1c663cac819cd3b78f8bfa14706",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "semi_critical"
+        },
+        "5/0/init/2/3/value/0/4/value/2/0/value": {
+          "type": "element",
+          "hash": "295d76ac17ed6de62223cef546362827",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "critical"
+        },
+        "5/0/init/2/3/value/0/4/value/3/0/value": {
+          "type": "element",
+          "hash": "c9463885e69357b4c9d7c2088d1c0346",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "over_exploited"
+        },
+        "5/0/init/3/1/value": {
+          "type": "element",
+          "hash": "5843e2c1dd9bee075c02fbe793caac2f",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Lowest extraction rates in TN?"
+        },
+        "5/0/init/3/2/value": {
+          "type": "element",
+          "hash": "af9dd055155c756f1f39af8c505160f9",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Tamil Nadu shows varied extraction patterns. Here are some districts with lower extraction rates compared to their recharge capacity."
+        },
+        "5/0/init/3/3/value/0/2/value": {
+          "type": "element",
+          "hash": "3327bb713f3a19543fca30921f134e2c",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Low Extraction Districts in Tamil Nadu"
+        },
+        "5/0/init/3/3/value/0/3/value": {
+          "type": "element",
+          "hash": "0ff54c31d8dc8f4d59f84e8dae5b934c",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Districts with sustainable extraction levels"
+        },
+        "5/0/init/3/3/value/0/4/value/0/0/value": {
+          "type": "element",
+          "hash": "43ff3abf5c729d004fa3eaa59827baa1",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Nilgiris"
+        },
+        "5/0/init/3/3/value/0/4/value/1/0/value": {
+          "type": "element",
+          "hash": "c66637b7b8a8b274d06081ce2c595829",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Kanyakumari"
+        },
+        "5/0/init/3/3/value/0/4/value/2/0/value": {
+          "type": "element",
+          "hash": "53a37b3e7961f59752885ab1cec98f73",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Dharmapuri"
+        },
+        "6/0/init/0/0/value": {
+          "type": "element",
+          "hash": "465fc7cb188d409cf893b4eb9daeb4ab",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "What is the groundwater status in Gujarat?"
+        },
+        "6/0/init/0/1/value": {
+          "type": "element",
+          "hash": "465fc7cb188d409cf893b4eb9daeb4ab",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "What is the groundwater status in Gujarat?"
+        },
+        "6/0/init/0/2/value": {
+          "type": "element",
+          "hash": "86ffe11944a07ade1dabb0f3a73a8dd4",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Based on the 2022-2023 assessment, Gujarat has a diverse groundwater profile with varying extraction levels across its 248 assessment blocks."
+        },
+        "6/0/init/0/3/value/0/1/value": {
+          "type": "element",
+          "hash": "d529e7e064389467ec8cdffee9539ba4",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Gujarat Groundwater Summary"
+        },
+        "6/0/init/0/3/value/1/2/value": {
+          "type": "element",
+          "hash": "7e123f0b012e9ecd4e531f3bcda5cb65",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Category Distribution in Gujarat"
+        },
+        "6/0/init/0/3/value/1/3/value": {
+          "type": "element",
+          "hash": "d7c7b385e9cedfd354fd75f12b810e78",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Breakdown of groundwater assessment categories"
+        },
+        "6/0/init/1/0/value": {
+          "type": "element",
+          "hash": "31807a8cec960133611a05860ae95701",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Compare Punjab vs Haryana"
+        },
+        "6/0/init/1/1/value": {
+          "type": "element",
+          "hash": "31807a8cec960133611a05860ae95701",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Compare Punjab vs Haryana"
+        },
+        "6/0/init/1/2/value": {
+          "type": "element",
+          "hash": "60a456103ddbb1109495ba99e0569e05",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Punjab and Haryana show contrasting groundwater extraction patterns. Punjab has higher over-exploitation rates, while Haryana maintains better balance."
+        },
+        "6/0/init/1/3/value/0/2/value": {
+          "type": "element",
+          "hash": "71d0221568ea239bc02e759f05caa450",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "State Comparison: Punjab vs Haryana"
+        },
+        "6/0/init/1/3/value/0/3/value": {
+          "type": "element",
+          "hash": "f2f54c63b62009a96e4f0b67a1bf990c",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Total extraction and recharge comparison"
+        },
+        "6/0/init/2/0/value": {
+          "type": "element",
+          "hash": "2bb4f1bbb9be56d0802b7a7996e86c31",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "List Critical blocks in Rajasthan"
+        },
+        "6/0/init/2/1/value": {
+          "type": "element",
+          "hash": "2bb4f1bbb9be56d0802b7a7996e86c31",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "List Critical blocks in Rajasthan"
+        },
+        "6/0/init/2/2/value": {
+          "type": "element",
+          "hash": "4cc2922ddd43eb57160a728c80a4a2d5",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Rajasthan has several blocks classified as Critical based on the latest assessment. Here's the category distribution:"
+        },
+        "6/0/init/2/3/value/0/2/value": {
+          "type": "element",
+          "hash": "3cde1f64ef2db3b11993f8bf8e43beac",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Rajasthan Block Categories"
+        },
+        "6/0/init/2/3/value/0/3/value": {
+          "type": "element",
+          "hash": "682609f3d16f1dec3f363fd6513a53a3",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Distribution across assessment categories"
+        },
+        "6/0/init/3/0/value": {
+          "type": "element",
+          "hash": "5843e2c1dd9bee075c02fbe793caac2f",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Lowest extraction rates in TN?"
+        },
+        "6/0/init/3/1/value": {
+          "type": "element",
+          "hash": "5843e2c1dd9bee075c02fbe793caac2f",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Lowest extraction rates in TN?"
+        },
+        "6/0/init/3/2/value": {
+          "type": "element",
+          "hash": "af9dd055155c756f1f39af8c505160f9",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Tamil Nadu shows varied extraction patterns. Here are some districts with lower extraction rates compared to their recharge capacity."
+        },
+        "6/0/init/3/3/value/0/2/value": {
+          "type": "element",
+          "hash": "3327bb713f3a19543fca30921f134e2c",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Low Extraction Districts in Tamil Nadu"
+        },
+        "6/0/init/3/3/value/0/3/value": {
+          "type": "element",
+          "hash": "0ff54c31d8dc8f4d59f84e8dae5b934c",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Districts with sustainable extraction levels"
+        },
+        "6/declaration/body/5/argument/1/1/1": {
+          "type": "element",
+          "hash": "0d76195c6937a8b850d0795bfb8e0e2b",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Try It Out"
+        },
+        "6/declaration/body/5/argument/1/1/3": {
+          "type": "element",
+          "hash": "045ba03adb6a77343aeddc78d24eba62",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "See INGRES AI in Action"
+        },
+        "6/declaration/body/5/argument/1/1/5": {
+          "type": "element",
+          "hash": "789104813ec11d44c76d422c1075973b",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Ask questions about groundwater data and get instant AI-powered insights"
+        },
+        "6/declaration/body/5/argument/1/5/1/3/1-placeholder": {
+          "type": "attribute",
+          "hash": "8bb79370282749ae26713d0238527eee",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Ask about specific districts, extraction rates, or trends..."
+        },
+        "7/declaration/body/5/argument/1/1/1": {
+          "type": "element",
+          "hash": "0d76195c6937a8b850d0795bfb8e0e2b",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Try It Out"
+        },
+        "7/declaration/body/5/argument/1/1/3": {
+          "type": "element",
+          "hash": "045ba03adb6a77343aeddc78d24eba62",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "See INGRES AI in Action"
+        },
+        "7/declaration/body/5/argument/1/1/5": {
+          "type": "element",
+          "hash": "789104813ec11d44c76d422c1075973b",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Ask questions about groundwater data and get instant AI-powered insights"
+        },
+        "7/declaration/body/5/argument/1/5/1/3/1-placeholder": {
+          "type": "attribute",
+          "hash": "8bb79370282749ae26713d0238527eee",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Ask about specific districts, extraction rates, or trends..."
+        }
+      }
+    },
+    "../components/MessageList.tsx": {
+      "scopes": {
+        "10/declaration/body/0/argument/1/expression/0/body/1/expression/right/1": {
+          "type": "element",
+          "hash": "e0e1d839f9b3efe47169683b60a7266e",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "🇮🇳"
+        },
+        "10/declaration/body/0/argument/1/expression/0/body/3/1/expression/alternate/5/expression/right/1/1": {
+          "type": "element",
+          "hash": "d3e2e4d20f64514a3833ed3e8a7de675",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Suggestions"
+        }
+      }
+    },
+    "../components/charts/ViewChartsTitle.tsx": {
+      "scopes": {
+        "1/declaration/body/0/argument": {
+          "type": "element",
+          "hash": "3a1590d5e2922a1a8bc0ce182a1025e6",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "View Charts<element:span><element:ChartAverageIcon></element:ChartAverageIcon></element:span>"
+        }
+      }
+    },
+    "../components/landing/DataSources.tsx": {
+      "scopes": {
+        "2/0/init/0/0/value": {
+          "type": "element",
+          "hash": "5520fb77a3155f74738404fca5646fed",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "CGWB Reports"
+        },
+        "2/0/init/0/1/value": {
+          "type": "element",
+          "hash": "d64c56e6598c6310b20d681270efbf53",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Central Ground Water Board official documentation."
+        },
+        "2/0/init/1/0/value": {
+          "type": "element",
+          "hash": "e3f2d2e764bc8900aa19b75895968ad3",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "State Assessments (2022-23)"
+        },
+        "2/0/init/1/1/value": {
+          "type": "element",
+          "hash": "ce8763cb69d32cea608bc7a8d21a7122",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Latest block-level extraction data."
+        },
+        "2/0/init/2/0/value": {
+          "type": "element",
+          "hash": "821670776739768cb2f550fd0e46a2ba",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Recharge Studies"
+        },
+        "2/0/init/2/1/value": {
+          "type": "element",
+          "hash": "4acaa22798b70dcea9ef531d465047c7",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Scientific estimates of ground replenishment."
+        },
+        "3/0/init/0/0/value": {
+          "type": "element",
+          "hash": "4824a7925ba3b93eed259b70984295ed",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "100% Local Processing"
+        },
+        "3/0/init/0/1/value": {
+          "type": "element",
+          "hash": "175b2445cc3212418eb8e15a6c3491b3",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "No external API dependencies for embeddings."
+        },
+        "3/0/init/1/0/value": {
+          "type": "element",
+          "hash": "b427ab86b70b052c21581a61fa7016fd",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Context-Aware"
+        },
+        "3/0/init/1/1/value": {
+          "type": "element",
+          "hash": "2b5219322d9828d4501fb37ffe0e21cd",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Maintains conversation history for better flow."
+        },
+        "3/0/init/2/0/value": {
+          "type": "element",
+          "hash": "b6ccff871b5ea23b4e80e3c7f94d5bee",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Privacy-Focused"
+        },
+        "3/0/init/2/1/value": {
+          "type": "element",
+          "hash": "13fb318031e96053c8c1990f4ef4bce3",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "No data collection or user tracking."
+        },
+        "3/0/init/3/0/value": {
+          "type": "element",
+          "hash": "67e061f3f229fe18aa71bac518b2cb36",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Open Data"
+        },
+        "3/0/init/3/1/value": {
+          "type": "element",
+          "hash": "5a15d27e2fe1ca8ed765f10042c38ce4",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Built on public government reports."
+        },
+        "4/declaration/body/0/argument/1/1/3/1": {
+          "type": "element",
+          "hash": "0ec3c3f04d611cab13fa1703f6785652",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Data Sources"
+        },
+        "4/declaration/body/0/argument/1/1/7/1": {
+          "type": "element",
+          "hash": "e95e1eaa57acc72b686b8f4e93e7dd5b",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Key Highlights"
+        }
+      }
+    },
+    "../components/landing/Features.tsx": {
+      "scopes": {
+        "2/0/init/0/2/value": {
+          "type": "element",
+          "hash": "08f7548fe8bcf00a4d23d708bb952cf8",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Conversational AI Assistant"
+        },
+        "2/0/init/0/3/value": {
+          "type": "element",
+          "hash": "8a3f9dd6344359d7ea753a1c42b685ad",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Ask questions in plain English and get context-aware answers about groundwater data with streaming responses."
+        },
+        "2/0/init/1/2/value": {
+          "type": "element",
+          "hash": "5077f8abb5ab4a67119768345f803618",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Comprehensive Data"
+        },
+        "2/0/init/1/3/value": {
+          "type": "element",
+          "hash": "2d4ab259c62a55ecb61d97b2bd00d308",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Access data for all 28 states, 8 UTs, and 6,000+ blocks. Analyze historical trends and recharge vs extraction metrics."
+        },
+        "2/0/init/2/2/value": {
+          "type": "element",
+          "hash": "59fd62da1ffde557d51a4349b65e330c",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Smart Visualization"
+        },
+        "2/0/init/2/3/value": {
+          "type": "element",
+          "hash": "f1c89acb26e6a1eea5e7667799f2b85a",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Auto-generated charts and graphs. Comparative bar charts, distribution pie charts, and statistical summaries."
+        },
+        "2/0/init/3/2/value": {
+          "type": "element",
+          "hash": "7bf5135d75d826138fd1476169d24019",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Advanced Search"
+        },
+        "2/0/init/3/3/value": {
+          "type": "element",
+          "hash": "05aeeffe731003b538413b575385f58c",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Filter by category (Safe, Critical, Over-Exploited). Search by specific regions or extraction levels."
+        },
+        "2/0/init/4/2/value": {
+          "type": "element",
+          "hash": "cbe8d2bec18e41b034cb01d9a8dbf1f5",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Detailed Metrics"
+        },
+        "2/0/init/4/3/value": {
+          "type": "element",
+          "hash": "cf9d2d3e4d922cf123fabece332e892e",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "View total extraction (ham), recharge data, net availability, and irrigation breakdown per block."
+        },
+        "2/0/init/5/2/value": {
+          "type": "element",
+          "hash": "77e359758b6f7bc918bbf0e8cc2c3499",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Interactive Map"
+        },
+        "2/0/init/5/3/value": {
+          "type": "element",
+          "hash": "2646ba3c07de9b581b3f923fa27ce6a5",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Visual representation of groundwater status with color-coded regions and pan/zoom capabilities."
+        },
+        "3/declaration/body/0/argument/1/1/1": {
+          "type": "element",
+          "hash": "1800f880985c5876dc511a59346b4f9e",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "What You Can Do"
+        },
+        "3/declaration/body/0/argument/1/1/3": {
+          "type": "element",
+          "hash": "a82dec05a4555e449eee9995a4402a9b",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "A comprehensive suite of tools designed for researchers, policymakers, and citizens."
+        }
+      }
+    },
+    "../components/landing/Footer.tsx": {
+      "scopes": {
+        "1/declaration/body/0/argument/1/1/1": {
+          "type": "element",
+          "hash": "70fb313c75309dfb04cc893a7ae43a17",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "© 2025 INGRES AI. All rights reserved."
+        },
+        "1/declaration/body/0/argument/1/1/3/1": {
+          "type": "element",
+          "hash": "daa64d7fb8b9ff0e8084dcef7bf9fb3f",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Built with"
+        },
+        "1/declaration/body/0/argument/1/1/3/5": {
+          "type": "element",
+          "hash": "19ec47b39ed9c81fb44c3c1b924551de",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "for water conservation"
+        }
+      }
+    },
+    "../components/landing/Hero.tsx": {
+      "scopes": {
+        "6/0/init/0/0/value": {
+          "type": "element",
+          "hash": "d6435bb2e52365046ead29dd06232dd2",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Safe"
+        },
+        "6/0/init/1/0/value": {
+          "type": "element",
+          "hash": "7935a93d1dba08d9948ceddafab084de",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Semi-Critical"
+        },
+        "6/0/init/2/0/value": {
+          "type": "element",
+          "hash": "eb327cd411b50aee954f8d1d215d003a",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Critical"
+        },
+        "6/0/init/3/0/value": {
+          "type": "element",
+          "hash": "5a1a6adab77483bdb3b908bfb4e3be24",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Over-Exploited"
+        },
+        "8/0/init/0/value/0/value": {
+          "type": "element",
+          "hash": "4d1a03d77de187a6bf7abc455afeb4bb",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Depth (m)"
+        },
+        "9/declaration/body/0/argument/13/1/1": {
+          "type": "element",
+          "hash": "b2523a34f30589c12fc77df17c5e41c0",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Water Level Trend"
+        },
+        "9/declaration/body/0/argument/13/1/3": {
+          "type": "element",
+          "hash": "9770868bfe31628c248b3ada37041505",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Depth Below Ground (m)"
+        },
+        "9/declaration/body/0/argument/13/1/7": {
+          "type": "element",
+          "hash": "96e4dfdad649748f410e44a10f83f896",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "⚠ Declining trend observed"
+        },
+        "9/declaration/body/0/argument/3/1/1/1/1": {
+          "type": "element",
+          "hash": "6ca1d05d79c1d8ab7488abec0af86563",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Unlock India's"
+        },
+        "9/declaration/body/0/argument/3/1/1/1/5": {
+          "type": "element",
+          "hash": "df35def4876655f9d62fda3927fb1f4b",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Groundwater"
+        },
+        "9/declaration/body/0/argument/3/1/1/1/8/1": {
+          "type": "element",
+          "hash": "3acab229b8007a9c39a0d0d9730b87fa",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Intelligence"
+        },
+        "9/declaration/body/0/argument/3/1/1/3/1": {
+          "type": "element",
+          "hash": "761539c303dbaf78dda3a4f2252f4654",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Transform complex hydrogeological data into actionable insights with AI-powered analytics for sustainable water resource management"
+        },
+        "9/declaration/body/0/argument/3/1/11/1/1/1/expression/0/body": {
+          "type": "element",
+          "hash": "86fb685cb3590abf790a7297add8e544",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "★"
+        },
+        "9/declaration/body/0/argument/3/1/11/1/3/1": {
+          "type": "element",
+          "hash": "edb869f43988c8ee5fa1a9491250b2ea",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Trusted by researchers and policymakers"
+        },
+        "9/declaration/body/0/argument/3/1/3/1/1/1/1": {
+          "type": "element",
+          "hash": "6063435a7dd223631548bd4487035d35",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "What's the groundwater status in my region?"
+        },
+        "9/declaration/body/0/argument/3/1/3/1/1/3/1/1": {
+          "type": "element",
+          "hash": "76a8497d7b546628b03bb81d5c1ce995",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Send"
+        },
+        "9/declaration/body/0/argument/3/1/7/1/1/1": {
+          "type": "element",
+          "hash": "f4df02596ab94bce6cf6e31cd59c7b87",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Get started now"
+        },
+        "9/declaration/body/0/argument/9/1/1": {
+          "type": "element",
+          "hash": "cac00ef9a652479bdef6d57e1fa4987b",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Groundwater Status"
+        },
+        "9/declaration/body/0/argument/9/1/3": {
+          "type": "element",
+          "hash": "bbe900aa7688c9b072bc7baacf6f164a",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Blocks by Category"
+        },
+        "9/declaration/body/0/argument/9/1/7/1/3": {
+          "type": "element",
+          "hash": "d6435bb2e52365046ead29dd06232dd2",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Safe"
+        },
+        "9/declaration/body/0/argument/9/1/7/3/3": {
+          "type": "element",
+          "hash": "7935a93d1dba08d9948ceddafab084de",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Semi-Critical"
+        },
+        "9/declaration/body/0/argument/9/1/7/5/3": {
+          "type": "element",
+          "hash": "eb327cd411b50aee954f8d1d215d003a",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Critical"
+        },
+        "9/declaration/body/0/argument/9/1/7/7/3": {
+          "type": "element",
+          "hash": "5a1a6adab77483bdb3b908bfb4e3be24",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Over-Exploited"
+        }
+      }
+    },
+    "../components/landing/Navigation.tsx": {
+      "scopes": {
+        "4/declaration/body/0/argument/1/1/3": {
+          "type": "element",
+          "hash": "8e8bec4351cf86166336058bdf0f77e6",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "INGRES AI"
+        },
+        "4/declaration/body/0/argument/1/3/3/1": {
+          "type": "element",
+          "hash": "5daec3f4a9835ac14c843a91b347b858",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Get started now"
+        }
+      }
+    },
+    "../components/landing/Stats.tsx": {
+      "scopes": {
+        "1/0/init/0/0/value": {
+          "type": "element",
+          "hash": "137d74651adc92c52e469c64c1e1c45e",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "6,000+"
+        },
+        "1/0/init/0/1/value": {
+          "type": "element",
+          "hash": "6bbda2c90dbd08ab6b441b4db216b216",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Blocks Covered"
+        },
+        "1/0/init/1/0/value": {
+          "type": "element",
+          "hash": "9dd495dbe8895d3c01212db9ff2b1ce4",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "28"
+        },
+        "1/0/init/1/1/value": {
+          "type": "element",
+          "hash": "39439bcc9d6742eb077b7b0b44952899",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "States & 8 UTs"
+        },
+        "1/0/init/2/0/value": {
+          "type": "element",
+          "hash": "d725d4b3e52d830695ad7816829a2847",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "700+"
+        },
+        "1/0/init/2/1/value": {
+          "type": "element",
+          "hash": "79b0836a0a3eccf1b146eb1c3fe9c2dd",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Districts"
+        },
+        "1/0/init/3/0/value": {
+          "type": "element",
+          "hash": "a98a0ce512942bdb11f923c28fbe5bb2",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Real-time"
+        },
+        "1/0/init/3/1/value": {
+          "type": "element",
+          "hash": "a33c1e2398826e9514db62372918587e",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "AI Responses"
+        }
+      }
+    },
+    "../components/landing/TechStack.tsx": {
+      "scopes": {
+        "2/0/init/0/1/value": {
+          "type": "element",
+          "hash": "66a966ca3dd6d56677854e7b68b79d14",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Groq LLM"
+        },
+        "2/0/init/1/1/value": {
+          "type": "element",
+          "hash": "0e111c980b4a255e5b9e83676f2c3c8b",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Qdrant Vector DB"
+        },
+        "2/0/init/2/1/value": {
+          "type": "element",
+          "hash": "7a6a197059512111cb88074068c6de2d",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Node.js Express"
+        },
+        "2/0/init/3/1/value": {
+          "type": "element",
+          "hash": "6eb0a7c408f3eaa826dbb9e17a82fd09",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Next.js 15"
+        },
+        "2/0/init/4/1/value": {
+          "type": "element",
+          "hash": "67243cf40ef77ee29ad6f6752cd0212c",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Python ETL"
+        },
+        "3/declaration/body/0/argument/1/1": {
+          "type": "element",
+          "hash": "1da4644e731e5cb5acd75022ebff1f83",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Built With"
+        }
+      }
+    },
+    "../components/landing/UseCases.tsx": {
+      "scopes": {
+        "1/0/init/0/0/value": {
+          "type": "element",
+          "hash": "638a9f729fa331c816b3706df2266a00",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Researchers & Scientists"
+        },
+        "1/0/init/0/1/value": {
+          "type": "element",
+          "hash": "c6db53368dc85af55f895b4bf43433be",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Access comprehensive datasets for hydrological studies and environmental impact assessments."
+        },
+        "1/0/init/1/0/value": {
+          "type": "element",
+          "hash": "c9d556447de035d4c60f2c43ff19f891",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Policy Makers"
+        },
+        "1/0/init/1/1/value": {
+          "type": "element",
+          "hash": "78a0d00fd3670e90d3ad650f90f9942d",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Derive data-driven insights for effective water management policies and allocation."
+        },
+        "1/0/init/2/0/value": {
+          "type": "element",
+          "hash": "4753a094276314ec44cbd0dd27012a36",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Farmers & Agriculture"
+        },
+        "1/0/init/2/1/value": {
+          "type": "element",
+          "hash": "b6eb7fba7b7f50e9a1995bf32b66620d",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Understand local groundwater availability to plan irrigation and crop cycles sustainably."
+        },
+        "1/0/init/3/0/value": {
+          "type": "element",
+          "hash": "672bd7d7b6ae1e035c0d8fe76d01084e",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "NGOs & Activists"
+        },
+        "1/0/init/3/1/value": {
+          "type": "element",
+          "hash": "a6eeaa3cc9f4976293bdcd4061098bc7",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Monitor water stress in specific regions to advocate for conservation efforts."
+        },
+        "1/0/init/4/0/value": {
+          "type": "element",
+          "hash": "c94ed2e39fb8359aa6ccad3c007bdf93",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Students & Educators"
+        },
+        "1/0/init/4/1/value": {
+          "type": "element",
+          "hash": "2d35e7eb88f0d964d203043838d3e152",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Use as an educational resource to teach about India's geography and water conservation."
+        },
+        "1/0/init/5/0/value": {
+          "type": "element",
+          "hash": "24d0c3902e806c17e4db1cb03a41d05e",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Urban Planners"
+        },
+        "1/0/init/5/1/value": {
+          "type": "element",
+          "hash": "f1408e7654cae2f5a03a9f6ea18b2bc4",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Plan sustainable water infrastructure based on net groundwater availability."
+        },
+        "2/declaration/body/0/argument/1/1": {
+          "type": "element",
+          "hash": "28b3a0da686baf8f1f29626ef2da1256",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Who Can Benefit"
+        }
+      }
+    },
+    "chat/ChatHeader.tsx": {
+      "scopes": {
+        "5/declaration/body/0/argument/1/1/3/1": {
+          "type": "element",
+          "hash": "e905a3e57b4535ec778f06ead4278b98",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "INGRES AI"
+        },
+        "5/declaration/body/0/argument/1/1/3/3": {
+          "type": "element",
+          "hash": "11cbe324f01a168b985a7622e1eb9d69",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Groundwater Resource Information"
+        },
+        "6/declaration/body/0/argument/1/1/3/1": {
+          "type": "element",
+          "hash": "e905a3e57b4535ec778f06ead4278b98",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "INGRES AI"
+        },
+        "6/declaration/body/0/argument/1/1/3/3": {
+          "type": "element",
+          "hash": "11cbe324f01a168b985a7622e1eb9d69",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Groundwater Resource Information"
+        },
+        "6/declaration/body/0/argument/1/3/3/1/1/expression/alternate": {
+          "type": "element",
+          "hash": "cba007d0d1cae57c3a71eb5fb73fa2d8",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Show Map"
+        },
+        "6/declaration/body/0/argument/1/3/3/1/1/expression/consequent": {
+          "type": "element",
+          "hash": "598760a4cae830a1cd01a77f52998ee1",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Hide Map"
+        },
+        "6/declaration/body/0/argument/1/3/3/expression/right/1/1/expression/alternate": {
+          "type": "element",
+          "hash": "709afbc86c5fdca279a111ea8e49d1c9",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Export"
+        },
+        "6/declaration/body/0/argument/1/3/3/expression/right/1/1/expression/consequent": {
+          "type": "element",
+          "hash": "7538a6b9286a7d84b3cdcb48f712c8f9",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Exporting..."
+        },
+        "6/declaration/body/0/argument/1/3/5/1/1/expression/alternate": {
+          "type": "element",
+          "hash": "cba007d0d1cae57c3a71eb5fb73fa2d8",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Show Map"
+        },
+        "6/declaration/body/0/argument/1/3/5/1/1/expression/consequent": {
+          "type": "element",
+          "hash": "598760a4cae830a1cd01a77f52998ee1",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Hide Map"
+        }
+      }
+    },
+    "chat/WelcomeView.tsx": {
+      "scopes": {
+        "4/declaration/body/0/argument/1/1": {
+          "type": "element",
+          "hash": "60e9b6eb167059d2292121fe41521e1f",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Hi, Welcome!"
+        },
+        "4/declaration/body/0/argument/1/3": {
+          "type": "element",
+          "hash": "722d7b3edcfa84091e35e7bb4ee4d1a0",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "How can I assist you today?"
+        },
+        "4/declaration/body/0/argument/3/1/expression/callee/object/0/1/value": {
+          "type": "element",
+          "hash": "a82a5a1b3155947837cdaadcd4a8f185",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Regional Analysis"
+        },
+        "4/declaration/body/0/argument/3/1/expression/callee/object/0/2/value": {
+          "type": "element",
+          "hash": "4bf21c4e809261faff0d9ea39d6a9e05",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Get groundwater status for {userLocation.state}"
+        },
+        "4/declaration/body/0/argument/3/1/expression/callee/object/1/1/value": {
+          "type": "element",
+          "hash": "435b8876d063e8cec673e9da97044d56",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Historical Trends"
+        },
+        "4/declaration/body/0/argument/3/1/expression/callee/object/1/2/value": {
+          "type": "element",
+          "hash": "e4a1915f68bdeeeb5d0963b34dc114e3",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "View trends for {userLocation.district}"
+        },
+        "4/declaration/body/0/argument/3/1/expression/callee/object/2/1/value": {
+          "type": "element",
+          "hash": "5793f21c8677b867da215f313a74a1aa",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Extraction Analysis"
+        },
+        "4/declaration/body/0/argument/3/1/expression/callee/object/2/2/value": {
+          "type": "element",
+          "hash": "c3277f9390ec4d2b84a4127e3521fc5c",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Analyze extraction changes in {userLocation.state}"
+        },
+        "4/declaration/body/0/argument/3/1/expression/callee/object/3/1/value": {
+          "type": "element",
+          "hash": "3cb4832a06d308b6a88f269499d40615",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "State Comparison"
+        },
+        "4/declaration/body/0/argument/3/1/expression/callee/object/3/2/value": {
+          "type": "element",
+          "hash": "667e262418ccb21986d7446207617710",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Compare data across multiple states"
+        },
+        "6/declaration/body/0/argument/1/1": {
+          "type": "element",
+          "hash": "60e9b6eb167059d2292121fe41521e1f",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Hi, Welcome!"
+        },
+        "6/declaration/body/0/argument/1/3": {
+          "type": "element",
+          "hash": "722d7b3edcfa84091e35e7bb4ee4d1a0",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "How can I assist you today?"
+        },
+        "6/declaration/body/0/argument/3/1/expression/callee/object/0/1/value": {
+          "type": "element",
+          "hash": "a82a5a1b3155947837cdaadcd4a8f185",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Regional Analysis"
+        },
+        "6/declaration/body/0/argument/3/1/expression/callee/object/0/2/value": {
+          "type": "element",
+          "hash": "4bf21c4e809261faff0d9ea39d6a9e05",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Get groundwater status for {userLocation.state}"
+        },
+        "6/declaration/body/0/argument/3/1/expression/callee/object/1/1/value": {
+          "type": "element",
+          "hash": "435b8876d063e8cec673e9da97044d56",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Historical Trends"
+        },
+        "6/declaration/body/0/argument/3/1/expression/callee/object/1/2/value": {
+          "type": "element",
+          "hash": "e4a1915f68bdeeeb5d0963b34dc114e3",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "View trends for {userLocation.district}"
+        },
+        "6/declaration/body/0/argument/3/1/expression/callee/object/2/1/value": {
+          "type": "element",
+          "hash": "5793f21c8677b867da215f313a74a1aa",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Extraction Analysis"
+        },
+        "6/declaration/body/0/argument/3/1/expression/callee/object/2/2/value": {
+          "type": "element",
+          "hash": "c3277f9390ec4d2b84a4127e3521fc5c",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Analyze extraction changes in {userLocation.state}"
+        },
+        "6/declaration/body/0/argument/3/1/expression/callee/object/3/1/value": {
+          "type": "element",
+          "hash": "3cb4832a06d308b6a88f269499d40615",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "State Comparison"
+        },
+        "6/declaration/body/0/argument/3/1/expression/callee/object/3/2/value": {
+          "type": "element",
+          "hash": "667e262418ccb21986d7446207617710",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Compare data across multiple states"
+        }
+      }
+    },
+    "chat/page.tsx": {
+      "scopes": {
+        "11/declaration/body/16/argument/1/7/1-placeholder": {
+          "type": "attribute",
+          "hash": "40994f1e03f79973687328d670064d56",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Ask me anything..."
+        },
+        "11/declaration/body/16/argument/5/1/expression/alternate/1/3": {
+          "type": "element",
+          "hash": "42f2bd9a8068dc037a3fb9502418c55e",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Map View"
+        },
+        "12/declaration/body/16/argument/1/7/1-placeholder": {
+          "type": "attribute",
+          "hash": "40994f1e03f79973687328d670064d56",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Ask me anything..."
+        },
+        "12/declaration/body/16/argument/5/1/expression/alternate/1/3": {
+          "type": "element",
+          "hash": "42f2bd9a8068dc037a3fb9502418c55e",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Map View"
+        },
+        "12/declaration/body/17/argument/1/7/1-placeholder": {
+          "type": "attribute",
+          "hash": "40994f1e03f79973687328d670064d56",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Ask me anything..."
+        },
+        "12/declaration/body/17/argument/5/1/expression/alternate/1/3": {
+          "type": "element",
+          "hash": "42f2bd9a8068dc037a3fb9502418c55e",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Map View"
+        },
+        "14/declaration/body/19/argument/1/7/1-placeholder": {
+          "type": "attribute",
+          "hash": "40994f1e03f79973687328d670064d56",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Ask me anything..."
+        },
+        "14/declaration/body/19/argument/9/1/expression/alternate/1/3": {
+          "type": "element",
+          "hash": "42f2bd9a8068dc037a3fb9502418c55e",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "Map View"
+        }
+      }
+    },
+    "layout.tsx": {
+      "scopes": {
+        "10/declaration/body/0/argument/1/1/1-content": {
+          "type": "attribute",
+          "hash": "1ec2f03a259b3e50ba9cbae31317a266",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "viewport-fit=cover, width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no"
+        },
+        "11/declaration/body/2/argument/1/1/1-content": {
+          "type": "attribute",
+          "hash": "1ec2f03a259b3e50ba9cbae31317a266",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "viewport-fit=cover, width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no"
+        },
+        "9/declaration/body/0/argument/1/1/1-content": {
+          "type": "attribute",
+          "hash": "1ec2f03a259b3e50ba9cbae31317a266",
+          "context": "",
+          "skip": false,
+          "overrides": {},
+          "content": "viewport-fit=cover, width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no"
+        }
+      }
+    }
+  }
+}
