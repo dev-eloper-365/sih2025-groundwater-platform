@@ -1,0 +1,15 @@
+{
+  "status": "commited",
+  "type": "frontend",
+  "scope": "codebase",
+  "localEndpoint": "http://localhost:3000",
+  "executionArgs": {
+    "projectName": "SIH2025-develop 6",
+    "projectPath": "/Users/patel/Code/SIH2025-develop 6",
+    "testIds": [],
+    "additionalInstruction": "",
+    "envs": {
+      "API_KEY": "sk-user-wKhQNiawC1LPol10v-SOsv8rH8jtLjFujMjp82Mrg5cqCLaa2aiS_9-_mECgpTjhmj3K0BbFourJnPolK-7-4si5buNgcHXuGSzgErRaUUamxKiG2QbRvqFCrey4qPN-SPQ"
+    }
+  }
+}
